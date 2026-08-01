@@ -60,6 +60,7 @@
   },
   "routes": [
     "camera://host/devices/query/list",
+    "camera://host/doctor/query/report",
     "camera://host/photo/command/capture",
     "camera://host/photo/query/analyze",
     "camera://host/photo/query/barcodes",

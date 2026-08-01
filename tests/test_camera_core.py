@@ -18,6 +18,7 @@ LIVE = os.environ.get("URIRUN_CAMERA_LIVE") == "1"
 def test_bindings_valid():
     b = c.urirun_bindings()
     assert set(b["bindings"]) == {
+        "camera://host/doctor/query/report",
         "camera://host/devices/query/list",
         "camera://host/photo/command/capture",
         "camera://host/photo/query/analyze",
