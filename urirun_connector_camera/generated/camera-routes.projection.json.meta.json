@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:05675532ff9cb5cc37ba39d2aa9f8215d1dfe0c6e0a566e8dc99b19db0214337",
+  "entryCount": 11,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:aad1cf247f34a40f07e095f61842b912f672b509b93aa94ce758a5218e399e69",
+      "format": "toon@1",
+      "path": "urirun_connector_camera/generated/camera-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "CAMERA_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:feef5ef106442d6f0eb1b489897ff39b2f9a3028d92134c93c4b405daf5c878f",
+  "source": "urirun_connector_camera/connector.registry.policy",
+  "specSha256": "sha256:63ec2371383cd08cfba5fcd1a87e9ab5edae0b6e7d45c9abbceff26eae58414b",
+  "target": "urirun_connector_camera/generated/camera-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}

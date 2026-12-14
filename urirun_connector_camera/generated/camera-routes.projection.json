@@ -1,0 +1,146 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/devices/query/list",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/devices/query/list"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/doctor/query/report",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "write"
+      ],
+      "id": "camera://host/photo/command/capture",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/command/capture"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/photo/query/analyze",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/query/analyze"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/photo/query/barcodes",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/query/barcodes"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/photo/query/compare",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/query/compare"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/photo/query/describe",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/query/describe"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/photo/query/inspect",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/query/inspect"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/photo/query/ocr",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/photo/query/ocr"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "read"
+      ],
+      "id": "camera://host/receipt/query/parse",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/receipt/query/parse"
+    },
+    {
+      "content_sha256": "sha256:294785b37091deaa7d2906ad972b19fe9f24447d9a89b07b8078c91fd0dad752",
+      "effects": [
+        "write"
+      ],
+      "id": "camera://host/upload/command/ingest",
+      "scheme": "camera",
+      "source_id": "CAMERA_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_camera/connector.manifest.json",
+      "uri": "camera://host/upload/command/ingest"
+    }
+  ],
+  "entry_count": 11,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CAMERA_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_camera/connector.registry.policy",
+  "spec_sha256": "sha256:63ec2371383cd08cfba5fcd1a87e9ab5edae0b6e7d45c9abbceff26eae58414b",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

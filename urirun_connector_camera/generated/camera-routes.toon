@@ -1,0 +1,13 @@
+# wellmanifest.registry/toon@1 projection=CAMERA_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[11]{id,uri,source_kind,effects}:
+  camera://host/devices/query/list,camera://host/devices/query/list,connector,read
+  camera://host/doctor/query/report,camera://host/doctor/query/report,connector,read
+  camera://host/photo/command/capture,camera://host/photo/command/capture,connector,write
+  camera://host/photo/query/analyze,camera://host/photo/query/analyze,connector,read
+  camera://host/photo/query/barcodes,camera://host/photo/query/barcodes,connector,read
+  camera://host/photo/query/compare,camera://host/photo/query/compare,connector,read
+  camera://host/photo/query/describe,camera://host/photo/query/describe,connector,read
+  camera://host/photo/query/inspect,camera://host/photo/query/inspect,connector,read
+  camera://host/photo/query/ocr,camera://host/photo/query/ocr,connector,read
+  camera://host/receipt/query/parse,camera://host/receipt/query/parse,connector,read
+  camera://host/upload/command/ingest,camera://host/upload/command/ingest,connector,write
